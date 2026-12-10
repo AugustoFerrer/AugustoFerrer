@@ -7,13 +7,13 @@
 </p>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/augustoferrer/" target="_blank">
+  <a href="https://www.linkedin.com/in/augusto-ferrer-011509334/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://www.instagram.com/augustoferrer/" target="_blank">
+  <a href="https://www.instagram.com/augusto_gtf/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="mailto:gutoprogramas05@gmail.com">
+  <a href="mailto:augustoferrer3011@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </div>
