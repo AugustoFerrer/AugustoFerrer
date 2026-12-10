@@ -1,10 +1,31 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Augusto+Ferrer+%F0%9F%91%8B;Computer+Engineering+Student+%40+IFPB;Backend+Developer+%7C+Python+%26+FastAPI;Applied+AI+%26+Embedded+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Augusto+Ferrer+%F0%9F%91%8B;Computer+Engineering+Student+%40+IFPB;Backend+Developer+%7C+Python+%26+FastAPI;Applied+AI+%26+Data+Engineering" alt="Typing SVG" />
 </div>
 
 <p align="center">
-  Computer Engineering undergraduate focused on building asynchronous backend services, applied AI pipelines, and embedded firmware.
+  Computer Engineering undergraduate focused on building asynchronous backend services, scalable APIs, and applied AI solutions.
 </p>
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/augustoferrer/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/augustoferrer/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="mailto:gutoprogramas05@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</div>
+
+---
+
+### 👨‍💻 Professional Summary
+
+- 🎓 **Computer Engineering Undergraduate at IFPB**, focused on backend architecture, relational databases, and applied Artificial Intelligence.
+- 🌍 **International Tech & English Fluency:** Completed an exchange program in Dublin, Ireland (IH Dublin), holding a **Cambridge English B2 First (FCE)** certification and participating in international tech ecosystems such as **Dublin Tech Week**.
+- 🤖 **Applied AI & Backend Focus:** Building **Zela.ai** and data-driven analytics pipelines, integrating asynchronous APIs, automated database migrations, and multimodal LLMs for real-world problem solving.
+- 🛠️ **Core Competencies:** RESTful API design, asynchronous processing, relational data modeling, containerization, and machine learning workflows using **Python, FastAPI, Java, SQL, Docker, Pandas, and scikit-learn**.
 
 ---
 
@@ -16,6 +37,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 **AI & Data**
@@ -24,23 +46,11 @@
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-**Embedded Systems, DevOps & Tools**
+**DevOps & Tools**
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
-![Raspberry Pi Pico](https://img.shields.io/badge/Raspberry%20Pi%20Pico-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-### Current Focus
-
-- Building **Zela.ai**, an asynchronous FastAPI backend integrated with multimodal LLMs for automated incident triage and structuring.
-- Developing applied Machine Learning & data pipelines for business analytics and predictive modeling.
-- Practicing data structures, algorithms, and system design for software engineering internships.
 
 ---
 
